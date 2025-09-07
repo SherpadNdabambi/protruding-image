@@ -1,0 +1,28 @@
+.arc {
+  background: #ecf0f3;
+  border-radius: 50%;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  height: 200px;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-42%, -37%);
+  width: 200px;
+  z-index: 1;
+}
+
+body {
+  background-color: #ecf0f3;
+}
+
+.hero-img {
+  border-radius: 0 0 69px 120px;
+  max-width: 200px;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-img-container {
+  position: relative;
+  text-align: center;
+}
